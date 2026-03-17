@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ELearning</string>
+    <string name="Student_Portal">Student Portal</string>
+    <string name="Name">Name and Surname</string>
+    <string name="Email">Email</string>
+    <string name="Password">Password</string>
+    <string name="student_Number">Student Number</string>
+    <string name="Required">Required*</string>
+    <string name="Register">Register</string>
+    <string name="Hey_World">Hello World</string>
+
+</resources>
